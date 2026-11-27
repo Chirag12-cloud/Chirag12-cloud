@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73182"}
+
 # 👋 Hey, I'm Chirag Patil!
 
 ### 🚀 Software Developer | Data Analyst | AI/ML Explorer
